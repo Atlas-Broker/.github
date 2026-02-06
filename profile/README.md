@@ -23,7 +23,7 @@
 
 Our flagship feature: **4 Google Gemini models compete in live autonomous trading**, each starting with $30,000, trading daily, and displaying real-time performance on a public leaderboard. Watch AI agents battle it out with full explainable AI transparency!
 
-**[View Competition Details →](./doc/AI_AGENT_COMPETITION.md)**
+**[View Competition Details →](../doc/04_AI_AGENT_COMPETITION.md)**
 
 ---
 
@@ -120,7 +120,7 @@ Atlas-Broker (Organization)
 - Database: Supabase + MongoDB Atlas (cloud)
 - Chat Bot: OpenClaw + Telegram API
 
-**[View Detailed Architecture →](./doc/ARCHITECTURE.md)**
+**[View Detailed Architecture →](../doc/03_ARCHITECTURE.md)**
 
 ---
 
@@ -210,16 +210,16 @@ curl -X POST http://localhost:8000/api/v1/jobs/run-competition-dev
 - **Backend API:** http://localhost:8000/docs
 - **Dashboard:** http://localhost:3000/dashboard (after sign-up)
 
-**[Complete Setup Guide →](./doc/SETUP_GUIDE.md)**
+**[Complete Setup Guide →](../doc/02_SETUP_GUIDE.md)**
 
 ---
 
 ## 📚 Documentation
 
 ### Getting Started
-- [Quick Start Guide](./doc/SETUP_GUIDE.md)
-- [System Architecture](./doc/ARCHITECTURE.md)
-- [AI Agent Competition](./doc/AI_AGENT_COMPETITION.md)
+- [Quick Start Guide](../doc/02_SETUP_GUIDE.md)
+- [System Architecture](../doc/03_ARCHITECTURE.md)
+- [AI Agent Competition](../doc/04_AI_AGENT_COMPETITION.md)
 
 ### Repository-Specific Docs
 - [Database Documentation](https://github.com/your-org/atlas-database/tree/main/doc)
@@ -228,8 +228,8 @@ curl -X POST http://localhost:8000/api/v1/jobs/run-competition-dev
 - [OpenClaw Chat Bot](https://github.com/your-org/atlas-openclaw/tree/main/doc)
 
 ### Component Guides
-- [Multi-Agent System](https://github.com/your-org/atlas-backend/blob/main/doc/11_MULTI_AGENT_SYSTEM.md)
-- [Database Schema](https://github.com/your-org/atlas-database/blob/main/doc/02_UNIFIED_SCHEMA.md)
+- [Multi-Agent System](https://github.com/your-org/atlas-backend/blob/main/doc/06_MULTI_AGENT_SYSTEM.md)
+- [Database Schema](https://github.com/your-org/atlas-database/blob/main/doc/03_SCHEMA_REFERENCE.md)
 - [API Reference](http://localhost:8000/docs) (FastAPI auto-generated)
 
 ---
@@ -379,6 +379,6 @@ This is proprietary software. Unauthorized copying, distribution, or use is proh
 
 **Built with ❤️ by the Atlas Team**
 
-[View Competition](http://localhost:3000/competition) • [Documentation](./doc) • [GitHub](https://github.com/Atlas-Broker)
+[View Competition](http://localhost:3000/competition) • [Documentation](../doc) • [GitHub](https://github.com/Atlas-Broker)
 
 </div>
