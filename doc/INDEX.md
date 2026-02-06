@@ -41,6 +41,15 @@ The `.github` repository contains **organization-level documentation** that span
    - Explainable AI
    - API endpoints
 
+### 💬 Chat Integration
+
+6. **[OPENCLAW_INTEGRATION.md](./OPENCLAW_INTEGRATION.md)** - Chat bot planning
+   - Telegram bot features
+   - Multi-platform support
+   - Trading commands
+   - AI agent chat
+   - Implementation roadmap
+
 ---
 
 ## 🗂️ Repository-Specific Documentation
@@ -78,6 +87,7 @@ Each repository has its own `/doc` folder with detailed documentation:
 | **Understand architecture** | [Architecture](./ARCHITECTURE.md) |
 | **Learn about AI competition** | [AI Agent Competition](./AI_AGENT_COMPETITION.md) |
 | **Quick test competition** | [Quick Start](./QUICK_START_COMPETITION.md) |
+| **Plan chat integration** | [OpenClaw Integration](./OPENCLAW_INTEGRATION.md) |
 | **Deploy to production** | [Setup Guide § Production](./SETUP_GUIDE.md#-next-steps) |
 
 ---

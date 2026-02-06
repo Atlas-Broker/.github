@@ -50,6 +50,13 @@ Our flagship feature: **4 Google Gemini models compete in live autonomous tradin
 - **Flexible Autonomy** - Observer, Copilot, Guarded Auto, Full Auto modes
 - **Risk Management** - Configurable stop losses, position limits, drawdown controls
 
+### 💬 Chat & Messaging Integration
+- **Telegram Bot** - Trade commands via Telegram
+- **Multi-platform support** - Discord, Slack (planned)
+- **AI agent access** - Chat with your trading agent
+- **Real-time alerts** - Trade notifications and market updates
+- **Portfolio commands** - Check positions via chat
+
 ### 📊 Platform Features
 - Real-time market data via Yahoo Finance
 - Multi-user support with role-based access (Trader, Admin, Superadmin)
@@ -61,7 +68,7 @@ Our flagship feature: **4 Google Gemini models compete in live autonomous tradin
 
 ## 🏗️ Architecture
 
-Atlas is built on a **3-tier microservices architecture** with separate repositories for each layer:
+Atlas is built on a **microservices architecture** with separate repositories for each layer:
 
 ```
 Atlas-Broker (Organization)
@@ -76,10 +83,16 @@ Atlas-Broker (Organization)
 │   ├── Trading scheduler
 │   └── Competition coordinator
 │
-└── 🎨 atlas-frontend/           # Next.js 14+ React frontend
-    ├── User dashboard
-    ├── Admin panels
-    └── Public competition page
+├── 🎨 atlas-frontend/           # Next.js 14+ React frontend
+│   ├── User dashboard
+│   ├── Admin panels
+│   └── Public competition page
+│
+└── 💬 atlas-openclaw/           # Chat & Telegram integration
+    ├── OpenClaw framework
+    ├── Telegram bot
+    ├── Multi-platform chat
+    └── AI agent access via messaging
 ```
 
 ### Tech Stack
@@ -105,6 +118,7 @@ Atlas-Broker (Organization)
 - Backend: AWS EC2 / Render
 - Frontend: Vercel
 - Database: Supabase + MongoDB Atlas (cloud)
+- Chat Bot: OpenClaw + Telegram API
 
 **[View Detailed Architecture →](./doc/ARCHITECTURE.md)**
 
@@ -131,6 +145,7 @@ mkdir Atlas-Broker && cd Atlas-Broker
 git clone https://github.com/your-org/atlas-database.git
 git clone https://github.com/your-org/atlas-backend.git
 git clone https://github.com/your-org/atlas-frontend.git
+git clone https://github.com/your-org/atlas-openclaw.git
 ```
 
 ### 2. Setup Database
@@ -210,6 +225,7 @@ curl -X POST http://localhost:8000/api/v1/jobs/run-competition-dev
 - [Database Documentation](https://github.com/your-org/atlas-database/tree/main/doc)
 - [Backend Documentation](https://github.com/your-org/atlas-backend/tree/main/doc)
 - [Frontend Documentation](https://github.com/your-org/atlas-frontend/tree/main/doc)
+- [OpenClaw Chat Bot](https://github.com/your-org/atlas-openclaw/tree/main/doc)
 
 ### Component Guides
 - [Multi-Agent System](https://github.com/your-org/atlas-backend/blob/main/doc/11_MULTI_AGENT_SYSTEM.md)
@@ -235,6 +251,7 @@ curl -X POST http://localhost:8000/api/v1/jobs/run-competition-dev
 - [ ] Advanced risk controls
 - [ ] Live market data feeds
 - [ ] Production deployment (AWS + Vercel)
+- [ ] Telegram bot integration (OpenClaw)
 
 ### 🔮 Phase 3: Advanced Features (Planned)
 - [ ] Multi-broker support
@@ -244,6 +261,8 @@ curl -X POST http://localhost:8000/api/v1/jobs/run-competition-dev
 - [ ] Mobile app (React Native)
 - [ ] Real-time WebSocket updates
 - [ ] Advanced analytics dashboard
+- [ ] Multi-platform chat (Discord, Slack)
+- [ ] Voice commands via chat
 
 ---
 
@@ -313,6 +332,7 @@ This is a private project. For authorized contributors:
 | Backend | ✅ Ready | 2.0 (Multi-Agent) | Localhost / Render |
 | Frontend | ✅ Ready | 1.0 | Localhost / Vercel |
 | Competition | ✅ Live | 1.0 | Public |
+| OpenClaw Bot | 🚧 Planned | 0.1 | Coming Soon |
 
 ---
 
@@ -351,6 +371,7 @@ This is proprietary software. Unauthorized copying, distribution, or use is proh
 - **Clerk** - Seamless authentication
 - **Vercel** - Frontend hosting and performance
 - **FastAPI** - High-performance Python backend
+- **OpenClaw** - Chat & messaging integration framework
 
 ---
 
